@@ -8,7 +8,7 @@
     { self, nixpkgs, flake-utils }:
     flake-utils.lib.eachDefaultSystem (system:
     let
-      ghc = "ghc910";
+      ghc = "ghc912";
       pkgs = nixpkgs.legacyPackages.${system};
 
       packageName = "hledger-locker";
