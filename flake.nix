@@ -32,7 +32,7 @@
           {
             pkg = "hledger-lib";
             ver = "2.0";
-            sha256 = "sha256-M2qhVYpuCqYz75X5fYvnhxJAVzQdWjCOSsMPsE1Xdbw=";
+            sha256 = "sha256-FNST89BqijvQuRqLvSwVGTes+xYff1W53wgEW6ggBzw=";
           }
           { };
         hledger-locker = hself.callCabal2nix packageName self { };
