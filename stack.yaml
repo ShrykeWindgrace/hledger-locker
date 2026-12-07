@@ -1,5 +1,5 @@
 ---
-resolver: lts-24.48  # 9.10.3
+resolver: nightly-2026-12-07  # ghc-9.12.4
 
 nix:
   enable: true
@@ -10,4 +10,4 @@ packages:
   - .
 
 extra-deps:
-  - hledger-lib-1.52 # current snapshot is 1.43.2
+  - hledger-lib-2.0 # not yet on stackage, only hackage

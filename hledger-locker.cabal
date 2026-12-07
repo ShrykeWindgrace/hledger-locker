@@ -53,7 +53,7 @@ library
     , directory
     , filepath
     , githash
-    , hledger-lib
+    , hledger-lib >=2.0
     , megaparsec >=9
     , mtl
     , selective ==0.7.*

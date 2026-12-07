@@ -42,7 +42,7 @@ default-extensions:
 library:
   source-dirs: src
   dependencies:
-    - hledger-lib
+    - hledger-lib >= 2.0
     - directory
     - filepath
     - githash

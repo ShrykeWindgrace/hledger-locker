@@ -5,15 +5,15 @@
 
 packages:
 - completed:
-    hackage: hledger-lib-1.52@sha256:8d3d164b4c4c0a3e76ff3061b7f61908d8e2400203c9514893155e096c6da9e9,8183
+    hackage: hledger-lib-2.0@sha256:d804e90d7f6b190660b22871ec6c16e6574f1ded420eb8dcc340d07f142bfd50,8854
     pantry-tree:
-      sha256: f51c61ce814257e24a4884d1e66bcdded07f9c9aed16839f78c963170ca7d6fd
-      size: 4741
+      sha256: d50274bef045bf50d28c23a66e69b1c497c0a11db333bc2b159c4027fca7454b
+      size: 5952
   original:
-    hackage: hledger-lib-1.52
+    hackage: hledger-lib-2.0
 snapshots:
 - completed:
-    sha256: 3286bb954fe0e7e0291ca61fac01a689b7165da9d7e8ba3c3a045be989c860fd
-    size: 732677
-    url: https://raw.githubusercontent.com/commercialhaskell/stackage-snapshots/master/lts/24/48.yaml
-  original: lts-24.48
+    sha256: 3952025f62da81381a954393d3f1448cc9b341d7d766fbb5f7dbdf0fe3905403
+    size: 783128
+    url: https://raw.githubusercontent.com/commercialhaskell/stackage-snapshots/master/nightly/2026/12/7.yaml
+  original: nightly-2026-12-07

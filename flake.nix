@@ -27,6 +27,14 @@
         dontCheck
       ];
       haskellPackages = pkgs.haskell.packages.${ghc}.extend (hself: hsuper: {
+        # hledger-lib 2.0.xx isn't on Stackage/nixpkgs yet, only Hackage
+        hledger-lib = hself.callHackageDirect
+          {
+            pkg = "hledger-lib";
+            ver = "2.0";
+            sha256 = "sha256-M2qhVYpuCqYz75X5fYvnhxJAVzQdWjCOSsMPsE1Xdbw=";
+          }
+          { };
         hledger-locker = hself.callCabal2nix packageName self { };
         stan = packagePostOverrides hsuper.stan;
         stylish-haskell = packagePostOverrides hsuper.stylish-haskell;
