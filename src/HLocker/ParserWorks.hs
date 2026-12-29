@@ -38,9 +38,10 @@ commentMarkers = ";#"
 
 parseLocker :: HUP.TextParser m Locker
 parseLocker = do
-    verb <- parseVerb
-    hspace1
-    date <- parseDate
+    (verb, date) <- choice [
+            (,) <$> parseVerb <* hspace1 <*> parseDate,
+            flip (,) <$> parseDate <* hspace1 <*> parseVerb
+        ]
     hspace1
     acc  <- HRC.accountnamep
     pure $ Locker {..}
