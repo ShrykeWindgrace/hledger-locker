@@ -6,9 +6,12 @@ We use a so-called `locker` file that contains directives of the form
 # this is a comment
 ; this is also a comment
 ; there are no inline comments
-; grammar is [close|open] Date AccountName, e.g.
+; [close|open] Date AccountName
 close 2022-01-01 assets:cash
 open 2022/01/02 equity
+; Date [close|open] AccountName also works in the same file
+2022-01-03 open assets:bank
+2022/01/04 close equity
 ; empty lines are ignored
 ```
 
